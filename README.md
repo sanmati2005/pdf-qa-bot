@@ -8,7 +8,7 @@ A local RAG (Retrieval-Augmented Generation) pipeline for querying PDF documents
 
 \## 🚀 Live Demo
 
-\[Click here to open the app](https://pdf-bot-sanmati.streamlit.app)
+\[Click here to open the app](https://pdfbot-sanmati2005.streamlit.app)
 
 
 
